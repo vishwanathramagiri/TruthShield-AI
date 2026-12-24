@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch TruthShield AI in Chrome",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}/frontend"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch TruthShield AI + Chrome Extension",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}/frontend",
+            "runtimeArgs": [
+                "--load-extension=${workspaceFolder}/chrome-extension"
+            ]
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch FastAPI Docs in Chrome",
+            "url": "http://127.0.0.1:8000/docs",
+            "webRoot": "${workspaceFolder}/backend"
+        }
+    ]
+}

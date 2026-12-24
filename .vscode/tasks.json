@@ -1,0 +1,75 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start TruthShield Backend (FastAPI)",
+            "type": "shell",
+            "command": ".\\.venv\\Scripts\\uvicorn.exe",
+            "args": [
+                "app.main:app",
+                "--app-dir",
+                "backend",
+                "--reload",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8000"
+            ],
+            "isBackground": true,
+            "presentation": {
+                "panel": "dedicated",
+                "reveal": "always",
+                "group": "truthshield"
+            },
+            "problemMatcher": {
+                "owner": "uvicorn",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "Uvicorn running on",
+                    "endsPattern": "Application startup complete"
+                }
+            }
+        },
+        {
+            "label": "Start TruthShield Frontend (Next.js)",
+            "type": "shell",
+            "command": "npm.cmd",
+            "args": [
+                "run",
+                "dev"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/frontend"
+            },
+            "isBackground": true,
+            "presentation": {
+                "panel": "dedicated",
+                "reveal": "always",
+                "group": "truthshield"
+            },
+            "problemMatcher": {
+                "owner": "nextjs",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "Next\\.js",
+                    "endsPattern": "Ready in"
+                }
+            }
+        },
+        {
+            "label": "Start TruthShield AI (Backend + Frontend)",
+            "dependsOn": [
+                "Start TruthShield Backend (FastAPI)",
+                "Start TruthShield Frontend (Next.js)"
+            ],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        }
+    ]
+}
