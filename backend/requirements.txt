@@ -1,0 +1,25 @@
+# Core ML & Data Processing
+pandas>=2.1.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+scikit-learn>=1.4.0,<2.0.0
+joblib>=1.3.2,<2.0.0
+
+# Backend API
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+pydantic-settings>=2.3.0,<3.0.0
+python-multipart>=0.0.9
+
+# Screenshot OCR (local, offline — no external Tesseract binary required)
+pillow>=10.3.0
+rapidocr-onnxruntime>=1.3.0
+
+# Database (PostgreSQL ready; defaults to SQLite locally)
+sqlalchemy>=2.0.30,<3.0.0
+# Uncomment when connecting to PostgreSQL:
+# psycopg2-binary>=2.9.9,<3.0.0
+
+# Testing
+pytest>=8.2.0,<9.0.0
+httpx>=0.27.0,<1.0.0
