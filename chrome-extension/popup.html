@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TruthShield AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-brand">
+        <img src="icons/icon48.png" alt="TruthShield AI" class="logo" />
+        <div>
+          <h1>TruthShield <span>AI</span></h1>
+          <p class="subtitle">Real/Fake &amp; Harmful Link Guard</p>
+        </div>
+      </div>
+      <button id="themeToggle" class="theme-btn" title="Toggle light / dark mode" aria-label="Toggle light / dark mode">
+        ☾
+      </button>
+    </header>
+
+    <main class="main">
+      <button id="checkCurrentTab" class="btn btn-primary">
+        Check Current Tab URL
+      </button>
+
+      <div class="divider"><span>or paste URL / text</span></div>
+
+      <textarea
+        id="inputBox"
+        rows="3"
+        placeholder="Paste a link, email snippet, or claim..."
+      ></textarea>
+      <div class="actions">
+        <button id="analyzeBtn" class="btn btn-secondary">Analyze Input</button>
+        <button id="openWebBtn" class="btn btn-ghost" title="Open full web dashboard">
+          Full App ↗
+        </button>
+      </div>
+
+      <div id="status" class="status hidden"></div>
+
+      <section id="resultCard" class="result hidden">
+        <div id="alertBanner" class="alert-banner"></div>
+        <div class="meta-row">
+          <span id="verdictPill" class="pill"></span>
+          <span id="riskScore" class="score"></span>
+        </div>
+        <p id="summaryText" class="summary"></p>
+        <ul id="findingsList" class="findings"></ul>
+      </section>
+
+      <details class="settings">
+        <summary>Server Settings</summary>
+        <label for="apiBaseInput">FastAPI Server URL</label>
+        <input id="apiBaseInput" type="url" placeholder="http://127.0.0.1:8000" />
+        <label for="webBaseInput">Web Dashboard URL</label>
+        <input id="webBaseInput" type="url" placeholder="http://localhost:3000" />
+        <button id="saveSettings" class="btn btn-ghost small">Save URLs</button>
+      </details>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
