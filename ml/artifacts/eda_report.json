@@ -1,0 +1,51 @@
+{
+  "dataset_path": "D:\\Bablu\\OneDrive\\Desktop\\Trustshield AI\\ml\\data\\truthshield_dataset.csv",
+  "raw_rows": 1017,
+  "clean_rows": 579,
+  "rows_removed_total": 438,
+  "raw_null_text": 0,
+  "raw_null_label": 0,
+  "invalid_or_blank_rows_removed": 12,
+  "raw_exact_duplicates": 398,
+  "normalized_duplicates_removed": 426,
+  "duplicate_rate_pct": 41.89,
+  "conflicting_label_duplicates_removed": 0,
+  "class_distribution": {
+    "legitimate_0": 318,
+    "suspicious_1": 261,
+    "suspicious_ratio_pct": 45.08
+  },
+  "content_type_distribution": {
+    "news": 335,
+    "url": 136,
+    "email": 108
+  },
+  "content_type_by_label": {
+    "email": {
+      "legitimate": 60,
+      "suspicious": 48
+    },
+    "news": {
+      "legitimate": 185,
+      "suspicious": 150
+    },
+    "url": {
+      "legitimate": 73,
+      "suspicious": 63
+    }
+  },
+  "text_length_stats": {
+    "char_mean": 168.7,
+    "char_median": 194.0,
+    "char_min": 32,
+    "char_max": 280,
+    "word_mean": 21.5,
+    "word_median": 26.0,
+    "word_p95": 34.0
+  },
+  "splits": {
+    "train": 405,
+    "validation": 87,
+    "test": 87
+  }
+}
