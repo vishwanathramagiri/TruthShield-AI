@@ -1,0 +1,6 @@
+services:
+  trustshieldai:
+    image: trustshieldai
+    build:
+      context: .
+      dockerfile: ./Dockerfile
