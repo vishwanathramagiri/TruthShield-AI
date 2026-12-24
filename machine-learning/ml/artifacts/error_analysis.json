@@ -1,0 +1,85 @@
+{
+  "split": "test",
+  "total_samples": 87,
+  "total_errors": 3,
+  "error_rate_pct": 3.45,
+  "false_positives": 1,
+  "false_negatives": 2,
+  "errors_by_content_type": {
+    "news": 3
+  },
+  "insights": [
+    "1 false positive(s): legitimate items with urgent or sensational wording were flagged as suspicious.",
+    "2 false negative(s): subtle, calm-toned misinformation or spear-phishing slipped past pure bag-of-words signals."
+  ],
+  "samples": [
+    {
+      "text": "Observers on independent blogs argue a newly installed telecom tower frequency alters local sleep patterns nationwide.",
+      "content_type": "news",
+      "source": "curated_news_borderline_fake",
+      "true_label": 1,
+      "predicted_label": 0,
+      "error_type": "false_negative",
+      "suspicious_probability": 0.345,
+      "confidence": 0.655
+    },
+    {
+      "text": "Breaking alert: Severe storm warning prompts emergency evacuations along coastal highway overnight, officials confirm shelters are open.",
+      "content_type": "news",
+      "source": "curated_news_borderline_real",
+      "true_label": 0,
+      "predicted_label": 1,
+      "error_type": "false_positive",
+      "suspicious_probability": 0.5527,
+      "confidence": 0.5527
+    },
+    {
+      "text": "An unverified report suggests a regional treasury office plans to replace cash with expiring digital tokens before year-end.",
+      "content_type": "news",
+      "source": "curated_news_borderline_fake",
+      "true_label": 1,
+      "predicted_label": 0,
+      "error_type": "false_negative",
+      "suspicious_probability": 0.4982,
+      "confidence": 0.5018
+    }
+  ],
+  "holdout_summary": {
+    "total_samples": 174,
+    "total_errors": 3,
+    "false_positives": 1,
+    "false_negatives": 2,
+    "samples": [
+      {
+        "text": "Observers on independent blogs argue a newly installed telecom tower frequency alters local sleep patterns nationwide.",
+        "content_type": "news",
+        "source": "curated_news_borderline_fake",
+        "true_label": 1,
+        "predicted_label": 0,
+        "error_type": "false_negative",
+        "suspicious_probability": 0.345,
+        "confidence": 0.655
+      },
+      {
+        "text": "Breaking alert: Severe storm warning prompts emergency evacuations along coastal highway overnight, officials confirm shelters are open.",
+        "content_type": "news",
+        "source": "curated_news_borderline_real",
+        "true_label": 0,
+        "predicted_label": 1,
+        "error_type": "false_positive",
+        "suspicious_probability": 0.5527,
+        "confidence": 0.5527
+      },
+      {
+        "text": "An unverified report suggests a regional treasury office plans to replace cash with expiring digital tokens before year-end.",
+        "content_type": "news",
+        "source": "curated_news_borderline_fake",
+        "true_label": 1,
+        "predicted_label": 0,
+        "error_type": "false_negative",
+        "suspicious_probability": 0.4982,
+        "confidence": 0.5018
+      }
+    ]
+  }
+}

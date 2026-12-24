@@ -1,0 +1,313 @@
+{
+  "model_name": "TruthShield TF-IDF + Logistic Regression",
+  "trained_at": "2026-12-24T16:25:37.898101+00:00",
+  "best_hyperparameters": {
+    "C": 0.5,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "class_weight": "balanced"
+  },
+  "tuning_trials": [
+    {
+      "C": 0.5,
+      "val_accuracy": 1.0,
+      "val_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "val_accuracy": 1.0,
+      "val_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "val_accuracy": 1.0,
+      "val_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "val_accuracy": 1.0,
+      "val_f1": 1.0
+    }
+  ],
+  "validation_metrics": {
+    "samples": 87,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": {
+      "tn": 48,
+      "fp": 0,
+      "fn": 0,
+      "tp": 39
+    },
+    "classification_report": {
+      "legitimate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 39.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 87.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 87.0
+      }
+    },
+    "by_content_type": {
+      "email": {
+        "count": 16,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "news": {
+        "count": 50,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "url": {
+        "count": 21,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "test_metrics": {
+    "samples": 87,
+    "accuracy": 0.9655,
+    "precision": 0.9737,
+    "recall": 0.9487,
+    "f1": 0.961,
+    "roc_auc": 0.9963,
+    "confusion_matrix": {
+      "tn": 47,
+      "fp": 1,
+      "fn": 2,
+      "tp": 37
+    },
+    "classification_report": {
+      "legitimate": {
+        "precision": 0.9591836734693877,
+        "recall": 0.9791666666666666,
+        "f1-score": 0.9690721649484536,
+        "support": 48.0
+      },
+      "suspicious": {
+        "precision": 0.9736842105263158,
+        "recall": 0.9487179487179487,
+        "f1-score": 0.961038961038961,
+        "support": 39.0
+      },
+      "accuracy": 0.9655172413793104,
+      "macro avg": {
+        "precision": 0.9664339419978518,
+        "recall": 0.9639423076923077,
+        "f1-score": 0.9650555629937073,
+        "support": 87.0
+      },
+      "weighted avg": {
+        "precision": 0.9656839142190452,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.96547107354075,
+        "support": 87.0
+      }
+    },
+    "by_content_type": {
+      "email": {
+        "count": 16,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "news": {
+        "count": 51,
+        "accuracy": 0.9412,
+        "precision": 0.9545,
+        "recall": 0.913,
+        "f1": 0.9333
+      },
+      "url": {
+        "count": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "top_features": {
+    "suspicious_indicators": [
+      {
+        "term": "http",
+        "weight": 0.997
+      },
+      {
+        "term": "now",
+        "weight": 0.6875
+      },
+      {
+        "term": "claim",
+        "weight": 0.6706
+      },
+      {
+        "term": "account",
+        "weight": 0.6225
+      },
+      {
+        "term": "login",
+        "weight": 0.5574
+      },
+      {
+        "term": "confirm",
+        "weight": 0.5374
+      },
+      {
+        "term": "secret",
+        "weight": 0.5353
+      },
+      {
+        "term": "to",
+        "weight": 0.526
+      },
+      {
+        "term": "this",
+        "weight": 0.5114
+      },
+      {
+        "term": "it",
+        "weight": 0.483
+      },
+      {
+        "term": "click",
+        "weight": 0.48
+      },
+      {
+        "term": "not",
+        "weight": 0.4407
+      },
+      {
+        "term": "they",
+        "weight": 0.4325
+      },
+      {
+        "term": "insiders",
+        "weight": 0.4324
+      },
+      {
+        "term": "alert",
+        "weight": 0.4169
+      },
+      {
+        "term": "auth",
+        "weight": 0.4135
+      },
+      {
+        "term": "share",
+        "weight": 0.3998
+      },
+      {
+        "term": "anonymous",
+        "weight": 0.3964
+      }
+    ],
+    "legitimate_indicators": [
+      {
+        "term": "https",
+        "weight": -1.1001
+      },
+      {
+        "term": "for",
+        "weight": -0.709
+      },
+      {
+        "term": "org",
+        "weight": -0.6744
+      },
+      {
+        "term": "com",
+        "weight": -0.5901
+      },
+      {
+        "term": "public",
+        "weight": -0.5603
+      },
+      {
+        "term": "the",
+        "weight": -0.4987
+      },
+      {
+        "term": "www",
+        "weight": -0.4782
+      },
+      {
+        "term": "https www",
+        "weight": -0.4782
+      },
+      {
+        "term": "updated",
+        "weight": -0.4032
+      },
+      {
+        "term": "on",
+        "weight": -0.3931
+      },
+      {
+        "term": "quarterly",
+        "weight": -0.3907
+      },
+      {
+        "term": "will",
+        "weight": -0.3789
+      },
+      {
+        "term": "local",
+        "weight": -0.3724
+      },
+      {
+        "term": "that",
+        "weight": -0.3587
+      },
+      {
+        "term": "to the",
+        "weight": -0.3469
+      },
+      {
+        "term": "trends",
+        "weight": -0.3338
+      },
+      {
+        "term": "agency",
+        "weight": -0.3326
+      },
+      {
+        "term": "docs",
+        "weight": -0.3326
+      }
+    ]
+  }
+}
